@@ -26,4 +26,4 @@ HoloStack is packed with tools designed to make collecting easier and more enjoy
 *   **Completion Tracking**: See how close you are to completing your favorite sets.
 
 ---
-*Is there a feature mission? Head over to [GitHub Discussions](https://github.com/sgonzalezh/holostack/discussions) to suggest it!*
+*Is there a feature mission? Head over to [GitHub Discussions](https://github.com/SergioXp/HoloStack/discussions) to suggest it!*
